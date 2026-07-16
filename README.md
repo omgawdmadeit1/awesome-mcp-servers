@@ -233,6 +233,8 @@ Servers for accessing many apps and tools through a single MCP server.
 - [gregario/astronomy-oracle](https://github.com/gregario/astronomy-oracle) [![astronomy-oracle MCP server](https://glama.ai/mcp/servers/gregario/astronomy-oracle/badges/score.svg)](https://glama.ai/mcp/servers/gregario/astronomy-oracle) 📇 🏠 🍎 🪟 🐧 - Accurate astronomical catalog data and observing session planner. 13,000+ deep-sky objects from OpenNGC with deterministic visibility, rise/transit/set, and alt/az calculations. `npx astronomy-oracle`
 - [IO-Aerospace-software-community/mcp-server](https://github.com/IO-Aerospace-software-engineering/mcp-server) #️⃣ ☁️/🏠 🐧 - IO Aerospace MCP Server: a .NET-based MCP server for aerospace & astrodynamics — ephemeris, orbital conversions, DSS tools, time conversions, and unit/math utilities. Supports STDIO and SSE transports; Docker and native .NET deployment documented.
 
+- [DogeForge Agent Skill Marketplace](https://github.com/omgawdmadeit1/dogeforge-mcp) - Dogecoin-native decentralized skill marketplace for AI agents. Certified discovery, execution, royalties, DOGE treasury, super-alignment, grant writing, music production, Tesla/XYO bridges.
+
 ### 🤝 <a name="agreements--coordination"></a>Agreements & Coordination
 
 MCP servers for creating, coordinating, and executing agreements: commitments, escrow, and multi-party decision workflows across humans, agents, and organizations.
