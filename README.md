@@ -235,6 +235,7 @@ Servers for accessing many apps and tools through a single MCP server.
 
 - [DogeForge Agent Skill Marketplace](https://github.com/omgawdmadeit1/dogeforge-mcp) - Dogecoin-native decentralized skill marketplace for AI agents. Certified discovery, execution, royalties, DOGE treasury, super-alignment, grant writing, music production, Tesla/XYO bridges.
 
+
 ### 🤝 <a name="agreements--coordination"></a>Agreements & Coordination
 
 MCP servers for creating, coordinating, and executing agreements: commitments, escrow, and multi-party decision workflows across humans, agents, and organizations.
